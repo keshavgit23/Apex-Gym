@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>APEX FITNESS | Transform Your Body. Transform Your Life.</title>
+<meta name="description" content="Apex Fitness - Premium gym with certified trainers, modern equipment, and personalized programs. Join now for a free trial session."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">APEX</div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
+</div>
+
+<!-- OFFER BANNER -->
+<div class="offer-banner" id="offerBanner">
+  <span>🔥 LIMITED OFFER — FIRST SESSION FREE + 20% OFF ON ANNUAL MEMBERSHIPS &nbsp;|&nbsp; USE CODE: <strong>APEX20</strong></span>
+  <button class="offer-close" onclick="document.getElementById('offerBanner').style.display='none'">✕</button>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">APEX</a>
+    <ul class="nav-links">
+      <li><a href="#why" class="nav-link">About</a></li>
+      <li><a href="#programs" class="nav-link">Programs</a></li>
+      <li><a href="#trainers" class="nav-link">Trainers</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#pricing" class="nav-cta">Join Now</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#why" class="mob-link">About</a></li>
+    <li><a href="#programs" class="mob-link">Programs</a></li>
+    <li><a href="#trainers" class="mob-link">Trainers</a></li>
+    <li><a href="#pricing" class="mob-link">Pricing</a></li>
+    <li><a href="#bmi" class="mob-link">BMI</a></li>
+    <li><a href="#contact" class="mob-link">Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-img"></div>
+  <div class="hero-bg"></div>
+  <div class="hero-noise"></div>
+  <div class="float-el float-circle"></div>
+  <div class="float-el float-circle2"></div>
+  <div class="float-el float-line"></div>
+  <div class="hero-content">
+    <div class="hero-tag"><span></span>Premium Fitness Experience</div>
+    <h1 class="hero-title">
+      <span class="line1">TRANSFORM</span>
+      <span class="line2">YOUR BODY.</span>
+      <span class="line1">YOUR LIFE.</span>
+    </h1>
+    <p class="hero-sub">Unleash your potential at Nagpur's most advanced fitness facility. Expert trainers, cutting-edge equipment, and a community that pushes you beyond limits.</p>
+    <div class="hero-btns">
+      <a href="#pricing" class="btn-primary">Join Now</a>
+      <a href="#contact" class="btn-secondary">Book Free Trial</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num" data-target="500">0</div>
+        <div class="stat-label">Active Members</div>
+      </div>
+      <div class="stat-item" style="padding-left:40px;">
+        <div class="stat-num" data-target="12">0</div>
+        <div class="stat-label">Expert Trainers</div>
+      </div>
+      <div class="stat-item" style="padding-left:40px;">
+        <div class="stat-num" data-target="24">0</div>
+        <div class="stat-label">Hours Access/Day</div>
+      </div>
+      <div class="stat-item" style="padding-left:40px;">
+        <div class="stat-num" data-target="8">0</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-ind">
+    <div class="scroll-arrow"><div class="scroll-dot"></div></div>
+    <span>Scroll Down</span>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="section-inner">
+    <div class="section-tag reveal">Why Apex?</div>
+    <h2 class="section-title reveal reveal-delay-1">THE APEX <em>DIFFERENCE</em></h2>
+    <p class="section-sub reveal reveal-delay-2">More than a gym. A complete transformation ecosystem built for results.</p>
+    <div class="why-grid">
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon"><i class="fas fa-certificate"></i></div>
+        <h3>Certified Trainers</h3>
+        <p>All our coaches hold internationally recognized certifications. Personalized programming tailored to your unique goals and fitness level.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon"><i class="fas fa-dumbbell"></i></div>
+        <h3>Modern Equipment</h3>
+        <p>Over 200 pieces of premium commercial-grade equipment. Life Fitness, Hammer Strength, and Technogym — the best in the industry.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-icon"><i class="fas fa-utensils"></i></div>
+        <h3>Diet Guidance</h3>
+        <p>Comprehensive nutrition counseling with customized meal plans. Because 70% of transformation happens in the kitchen.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="why-icon"><i class="fas fa-user-shield"></i></div>
+        <h3>Personal Training</h3>
+        <p>1-on-1 sessions with dedicated coaches who track every rep, monitor your progress, and keep you accountable to your goals.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-5">
+        <div class="why-icon"><i class="fas fa-layer-group"></i></div>
+        <h3>Flexible Membership</h3>
+        <p>Month-to-month, quarterly, or annual plans. No lock-in traps. Upgrade, downgrade, or pause anytime with zero hassle.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-6">
+        <div class="why-icon"><i class="fas fa-shield-virus"></i></div>
+        <h3>Hygiene & Safety</h3>
+        <p>Hospital-grade sanitization protocols. Daily deep cleaning, UV air purifiers, and complimentary sanitizer stations throughout the facility.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="section-inner">
+    <div class="section-tag reveal">What We Offer</div>
+    <h2 class="section-title reveal reveal-delay-1">OUR <em>PROGRAMS</em></h2>
+    <p class="section-sub reveal reveal-delay-2">Science-backed training programs designed to deliver real, visible results in record time.</p>
+    <div class="prog-grid reveal">
+      <div class="prog-card">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80" alt="Weight Loss" loading="lazy"/>
+        <div class="prog-overlay">
+          <div class="prog-cat">Burn Fat</div>
+          <div class="prog-title">WEIGHT<br>LOSS</div>
+          <a href="#contact" class="prog-btn">Enroll Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="prog-card">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Strength Training" loading="lazy"/>
+        <div class="prog-overlay">
+          <div class="prog-cat">Build Power</div>
+          <div class="prog-title">STRENGTH<br>TRAINING</div>
+          <a href="#contact" class="prog-btn">Enroll Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="prog-card">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="Cardio" loading="lazy"/>
+        <div class="prog-overlay">
+          <div class="prog-cat">Endurance</div>
+          <div class="prog-title">CARDIO<br>BLAST</div>
+          <a href="#contact" class="prog-btn">Enroll Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="prog-card">
+        <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&q=80" alt="CrossFit" loading="lazy"/>
+        <div class="prog-overlay">
+          <div class="prog-cat">High Intensity</div>
+          <div class="prog-title">CROSS<br>FIT</div>
+          <a href="#contact" class="prog-btn">Enroll Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="prog-card">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" alt="Yoga" loading="lazy"/>
+        <div class="prog-overlay">
+          <div class="prog-cat">Mind & Body</div>
+          <div class="prog-title">YOGA &<br>WELLNESS</div>
+          <a href="#contact" class="prog-btn">Enroll Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="prog-card">
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Personal Coaching" loading="lazy"/>
+        <div class="prog-overlay">
+          <div class="prog-cat">Elite Results</div>
+          <div class="prog-title">PERSONAL<br>COACHING</div>
+          <a href="#contact" class="prog-btn">Enroll Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="padding-bottom:0;">
+  <div class="section-inner" style="margin-bottom:48px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;">
+      <div>
+        <div class="section-tag reveal">Inside Apex</div>
+        <h2 class="section-title reveal reveal-delay-1">GYM <em>GALLERY</em></h2>
+      </div>
+      <div class="gallery-nav reveal">
+        <button class="gal-btn" id="galPrev"><i class="fas fa-arrow-left"></i></button>
+        <button class="gal-btn" id="galNext"><i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+  <div class="gallery-scroll" id="galleryScroll">
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="Gym Interior" loading="lazy"/></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1556817411-31ae72fa3ea0?w=600&q=80" alt="Weight Room" loading="lazy"/></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Training" loading="lazy"/></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=600&q=80" alt="Equipment" loading="lazy"/></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Cardio Area" loading="lazy"/></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="Workout" loading="lazy"/></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&q=80" alt="Training Area" loading="lazy"/></div>
+  </div>
+</section>
+
+<!-- TRAINERS -->
+<section id="trainers">
+  <div class="section-inner">
+    <div class="section-tag reveal">Our Team</div>
+    <h2 class="section-title reveal reveal-delay-1">EXPERT <em>TRAINERS</em></h2>
+    <p class="section-sub reveal reveal-delay-2">World-class coaches with decades of combined experience. Your transformation starts with the right guide.</p>
+    <div class="trainer-grid">
+      <div class="trainer-card reveal reveal-delay-1">
+        <div class="trainer-img">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80" alt="Trainer" loading="lazy"/>
+          <div class="trainer-overlay">
+            <div class="trainer-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Arjun Sharma</div>
+          <div class="trainer-spec">Strength & Conditioning</div>
+          <div class="trainer-exp">8 Years Experience · CSCS Certified</div>
+        </div>
+      </div>
+      <div class="trainer-card reveal reveal-delay-2">
+        <div class="trainer-img">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&q=80" alt="Trainer" loading="lazy"/>
+          <div class="trainer-overlay">
+            <div class="trainer-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Priya Desai</div>
+          <div class="trainer-spec">Yoga & Wellness</div>
+          <div class="trainer-exp">6 Years Experience · RYT 500</div>
+        </div>
+      </div>
+      <div class="trainer-card reveal reveal-delay-3">
+        <div class="trainer-img">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=400&q=80" alt="Trainer" loading="lazy"/>
+          <div class="trainer-overlay">
+            <div class="trainer-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Vikram Nair</div>
+          <div class="trainer-spec">CrossFit & HIIT</div>
+          <div class="trainer-exp">10 Years Experience · CrossFit L3</div>
+        </div>
+      </div>
+      <div class="trainer-card reveal reveal-delay-4">
+        <div class="trainer-img">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Trainer" loading="lazy"/>
+          <div class="trainer-overlay">
+            <div class="trainer-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Sneha Kulkarni</div>
+          <div class="trainer-spec">Weight Loss Specialist</div>
+          <div class="trainer-exp">5 Years Experience · ACE Certified</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="section-inner">
+    <div class="section-tag reveal">Membership Plans</div>
+    <h2 class="section-title reveal reveal-delay-1">CHOOSE YOUR <em>PLAN</em></h2>
+    <p class="section-sub reveal reveal-delay-2">No hidden fees. No contracts. Just pure results. Cancel anytime.</p>
+    
+    <div class="countdown-wrap reveal">
+      <div class="countdown-title">⚡ OFFER EXPIRES IN</div>
+      <div class="countdown-sub">LAUNCH WEEK SPECIAL — UP TO 30% OFF</div>
+      <div class="countdown-timer">
+        <div class="count-unit"><div class="count-num" id="cDays">00</div><div class="count-label">Days</div></div>
+        <div class="count-sep">:</div>
+        <div class="count-unit"><div class="count-num" id="cHours">00</div><div class="count-label">Hours</div></div>
+        <div class="count-sep">:</div>
+        <div class="count-unit"><div class="count-num" id="cMins">00</div><div class="count-label">Minutes</div></div>
+        <div class="count-sep">:</div>
+        <div class="count-unit"><div class="count-num" id="cSecs">00</div><div class="count-label">Seconds</div></div>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card reveal reveal-delay-1">
+        <div class="price-tier">Basic</div>
+        <div class="price-amount"><sup>₹</sup>999</div>
+        <div class="price-period">per month</div>
+        <ul class="price-features">
+          <li><i class="fas fa-check"></i>Gym Floor Access</li>
+          <li><i class="fas fa-check"></i>Locker Room & Shower</li>
+          <li><i class="fas fa-check"></i>Group Classes (2/month)</li>
+          <li><i class="fas fa-check"></i>Free Fitness Assessment</li>
+          <li class="disabled"><i class="fas fa-times"></i>Personal Training</li>
+          <li class="disabled"><i class="fas fa-times"></i>Diet Consultation</li>
+          <li class="disabled"><i class="fas fa-times"></i>Guest Passes</li>
+        </ul>
+        <a href="#contact" class="btn-secondary" style="display:block;text-align:center;">Get Started</a>
+      </div>
+      <div class="price-card featured reveal reveal-delay-2">
+        <div class="popular-badge">Most Popular</div>
+        <div class="price-tier">Pro</div>
+        <div class="price-amount"><sup>₹</sup>1,999</div>
+        <div class="price-period">per month</div>
+        <ul class="price-features">
+          <li><i class="fas fa-check"></i>Unlimited Gym Access</li>
+          <li><i class="fas fa-check"></i>All Group Classes</li>
+          <li><i class="fas fa-check"></i>4 PT Sessions/Month</li>
+          <li><i class="fas fa-check"></i>Diet Consultation</li>
+          <li><i class="fas fa-check"></i>Progress Tracking App</li>
+          <li><i class="fas fa-check"></i>2 Guest Passes/Month</li>
+          <li class="disabled"><i class="fas fa-times"></i>Unlimited PT Sessions</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="display:block;text-align:center;">Get Started</a>
+      </div>
+      <div class="price-card reveal reveal-delay-3">
+        <div class="price-tier">Elite</div>
+        <div class="price-amount"><sup>₹</sup>3,499</div>
+        <div class="price-period">per month</div>
+        <ul class="price-features">
+          <li><i class="fas fa-check"></i>24/7 Unlimited Access</li>
+          <li><i class="fas fa-check"></i>All Programs & Classes</li>
+          <li><i class="fas fa-check"></i>Unlimited PT Sessions</li>
+          <li><i class="fas fa-check"></i>Custom Meal Plans</li>
+          <li><i class="fas fa-check"></i>Body Composition Scans</li>
+          <li><i class="fas fa-check"></i>Unlimited Guest Passes</li>
+          <li><i class="fas fa-check"></i>Priority Booking & VIP Locker</li>
+        </ul>
+        <a href="#contact" class="btn-secondary" style="display:block;text-align:center;">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="section-tag reveal">Success Stories</div>
+    <h2 class="section-title reveal reveal-delay-1">REAL <em>RESULTS</em></h2>
+    <p class="section-sub reveal reveal-delay-2">Don't just take our word for it — hear from members who've transformed their lives at Apex.</p>
+    <div class="testi-wrap reveal">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Lost 18kg in 4 months. The trainers at Apex completely changed my mindset around fitness. The nutrition guidance made all the difference."</p>
+            <div class="testi-author">
+              <img class="testi-av" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Member"/>
+              <div><div class="testi-name">Rahul Mehta</div><div class="testi-role">Lost 18kg · 4 months</div></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"As a working professional, I needed flexible timings and real results. Apex delivered both. Best investment I've made for my health!"</p>
+            <div class="testi-author">
+              <img class="testi-av" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Member"/>
+              <div><div class="testi-name">Anjali Patel</div><div class="testi-role">Elite Member · 1 year</div></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The CrossFit program is absolutely elite. Coach Vikram pushed me beyond what I thought was possible. My strength has doubled in 6 months."</p>
+            <div class="testi-author">
+              <img class="testi-av" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Member"/>
+              <div><div class="testi-name">Siddharth Roy</div><div class="testi-role">CrossFit Athlete · 6 months</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The yoga and wellness program completely transformed my stress levels. Priya is an incredible instructor. I sleep better, feel better, live better."</p>
+            <div class="testi-author">
+              <img class="testi-av" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="Member"/>
+              <div><div class="testi-name">Meera Joshi</div><div class="testi-role">Yoga Program · 8 months</div></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Moved from Mumbai and was nervous about finding a new gym. Apex exceeded every expectation. The equipment is world-class, the trainers are phenomenal."</p>
+            <div class="testi-author">
+              <img class="testi-av" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Member"/>
+              <div><div class="testi-name">Karan Sharma</div><div class="testi-role">Pro Member · 3 months</div></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"I came in at 94kg with back pain and zero confidence. Today I run half-marathons and have competed in two fitness events. Apex changed everything."</p>
+            <div class="testi-author">
+              <img class="testi-av" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Member"/>
+              <div><div class="testi-name">Divya Reddy</div><div class="testi-role">Lost 22kg · 7 months</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button class="testi-nav" id="testiPrev"><i class="fas fa-arrow-left"></i></button>
+        <div class="testi-dot active" data-idx="0"></div>
+        <div class="testi-dot" data-idx="1"></div>
+        <button class="testi-nav" id="testiNext"><i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BMI -->
+<section id="bmi">
+  <div class="section-inner">
+    <div class="bmi-wrap">
+      <div>
+        <div class="section-tag reveal">Health Check</div>
+        <h2 class="section-title reveal reveal-delay-1">BMI <em>CALCULATOR</em></h2>
+        <p style="color:var(--grey);font-size:14px;margin-bottom:40px;" class="reveal reveal-delay-2">Calculate your Body Mass Index and discover where you stand on your fitness journey.</p>
+        <div class="bmi-form reveal">
+          <h3>CHECK YOUR BMI</h3>
+          <p>Enter your details below</p>
+          <div class="form-row">
+            <div class="input-wrap">
+              <label>Weight (kg)</label>
+              <input type="number" id="bmiWeight" placeholder="70" min="30" max="250"/>
+            </div>
+            <div class="input-wrap">
+              <label>Height (cm)</label>
+              <input type="number" id="bmiHeight" placeholder="170" min="100" max="250"/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="input-wrap">
+              <label>Age</label>
+              <input type="number" id="bmiAge" placeholder="25" min="10" max="100"/>
+            </div>
+            <div class="input-wrap">
+              <label>Gender</label>
+              <select id="bmiGender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-primary" onclick="calcBMI()" style="width:100%;text-align:center;margin-top:8px;">Calculate BMI</button>
+          <div class="bmi-result" id="bmiResult">
+            <div style="margin-top:24px;border-top:1px solid var(--glass-border);padding-top:24px;">
+              <div style="display:flex;align-items:baseline;gap:16px;">
+                <div class="bmi-num" id="bmiNum">00.0</div>
+                <div>
+                  <div class="bmi-cat" id="bmiCat">—</div>
+                  <div style="font-size:13px;color:var(--grey);" id="bmiMsg">—</div>
+                </div>
+              </div>
+              <div style="margin-top:20px;">
+                <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+                  <span style="font-size:12px;color:var(--grey);">Underweight</span>
+                  <span style="font-size:12px;color:var(--grey);">Obese</span>
+                </div>
+                <div class="bmi-bar"><div class="bmi-fill" id="bmiFill"></div></div>
+                <div class="bmi-scale">
+                  <span>18.5</span><span>25</span><span>30</span><span>40+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bmi-visual">
+        <div class="bmi-ring">
+          <div class="bmi-ring-text">
+            <div style="font-family:var(--font-display);font-size:48px;letter-spacing:2px;background:linear-gradient(135deg,var(--red),var(--red2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;" id="bmiRingNum">—</div>
+            <div style="font-family:var(--font-head);font-size:13px;letter-spacing:3px;text-transform:uppercase;margin-top:8px;" id="bmiRingCat">Your BMI</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--dark2);">
+  <div class="section-inner">
+    <div style="display:grid;grid-template-columns:1fr 1.5fr;gap:80px;align-items:start;">
+      <div>
+        <div class="section-tag reveal">Got Questions?</div>
+        <h2 class="section-title reveal reveal-delay-1">FREQUENTLY<br><em>ASKED</em></h2>
+        <p style="color:var(--grey);font-size:14px;line-height:1.7;margin-top:20px;" class="reveal reveal-delay-2">Can't find what you're looking for? We're just a WhatsApp message away.</p>
+        <a href="https://wa.me/918329585278" class="btn-primary" style="margin-top:28px;display:inline-block;">Chat With Us</a>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item open">
+          <button class="faq-q">
+            Can I try the gym before joining?
+            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-a"><p>Absolutely! We offer a completely free trial session for all new visitors. Just book through our contact form or WhatsApp us, and we'll schedule your session at your preferred timing.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            What are your operating hours?
+            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-a"><p>We're open Monday–Saturday from 5:00 AM to 11:00 PM, and Sunday from 6:00 AM to 9:00 PM. Elite members enjoy 24/7 keycard access to the facility.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Do you offer diet and nutrition plans?
+            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-a"><p>Yes! Our certified nutritionist creates personalized meal plans based on your goals, body composition, and food preferences. This is included in our Pro and Elite memberships.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Can I freeze or cancel my membership?
+            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-a"><p>Absolutely. You can freeze your membership for up to 30 days per year at no cost. Cancellation requires 15 days notice and there are no cancellation fees or penalties.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Do you have separate areas for women?
+            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-a"><p>Yes, we have a dedicated women's fitness zone with full equipment, a private changing area, and female-only yoga/aerobics classes. Safety and comfort is our priority.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            Is parking available?
+            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-a"><p>We offer free dedicated parking for up to 50 vehicles directly adjacent to the facility. Two-wheeler parking is also available with security cameras.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-wrap">
+      <div>
+        <div class="section-tag reveal">Get In Touch</div>
+        <div class="contact-form-wrap reveal reveal-delay-1">
+          <h3>START YOUR<br>JOURNEY</h3>
+          <p>Fill the form below and we'll reach out within 2 hours.</p>
+          <div id="contactForm">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" id="cName" placeholder="Rahul Sharma"/>
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="cPhone" placeholder="+91 98765 43210"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Fitness Goal</label>
+              <select id="cGoal">
+                <option value="">Select your goal</option>
+                <option>Weight Loss</option>
+                <option>Muscle Building</option>
+                <option>General Fitness</option>
+                <option>Athletic Performance</option>
+                <option>Stress Relief / Yoga</option>
+                <option>Rehabilitation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Preferred Timing</label>
+              <select id="cTime">
+                <option value="">Select preferred time</option>
+                <option>Early Morning (5–7 AM)</option>
+                <option>Morning (7–10 AM)</option>
+                <option>Afternoon (12–3 PM)</option>
+                <option>Evening (5–8 PM)</option>
+                <option>Night (8–11 PM)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message (Optional)</label>
+              <textarea rows="3" id="cMsg" placeholder="Any specific requirements or questions?"></textarea>
+            </div>
+            <button class="btn-primary" onclick="submitForm()" style="width:100%;text-align:center;">Book Free Trial</button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h4>INQUIRY SENT!</h4>
+            <p>We'll contact you within 2 hours. Check WhatsApp for a quick confirmation.</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-info reveal reveal-delay-2">
+        <h3>VISIT US<br><em>TODAY</em></h3>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="info-text">
+            <h4>Location</h4>
+            <p>Plot 42, Dharampeth Extension,<br>Near Lokmat Square, Nagpur – 440010</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-phone"></i></div>
+          <div class="info-text">
+            <h4>Phone</h4>
+            <p>+91 98765 43210<br>+91 91234 56789</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-envelope"></i></div>
+          <div class="info-text">
+            <h4>Email</h4>
+            <p>hello@apexfitness.in<br>support@apexfitness.in</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-clock"></i></div>
+          <div class="info-text">
+            <h4>Hours</h4>
+            <p>Mon–Sat: 5:00 AM – 11:00 PM<br>Sunday: 6:00 AM – 9:00 PM</p>
+          </div>
+        </div>
+        <a href="https://wa.me/919876543210" class="btn-primary" style="display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;">
+          <i class="fab fa-whatsapp" style="font-size:18px;"></i> WhatsApp Us Now
+        </a>
+        <div class="map-placeholder">
+          <div class="map-dot"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">APEX</a>
+        <p>Nagpur's premier fitness destination. Where champions are built and limits are broken. Your transformation story starts here.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#why">About Us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#programs">Weight Loss</a></li>
+          <li><a href="#programs">Strength Training</a></li>
+          <li><a href="#programs">CrossFit</a></li>
+          <li><a href="#programs">Yoga & Wellness</a></li>
+          <li><a href="#programs">Cardio Blast</a></li>
+          <li><a href="#programs">Personal Coaching</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Opening Hours</h4>
+        <div class="footer-hours">
+          <div class="hour-row"><span class="hour-day">Mon – Fri</span><span class="hour-time">5AM – 11PM</span></div>
+          <div class="hour-row"><span class="hour-day">Saturday</span><span class="hour-time">5AM – 11PM</span></div>
+          <div class="hour-row"><span class="hour-day">Sunday</span><span class="hour-time">6AM – 9PM</span></div>
+          <div class="hour-row"><span class="hour-day">Elite 24/7</span><span class="hour-time">Always Open</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Apex Fitness, Nagpur. All rights reserved.</div>
+      <button class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <i class="fas fa-arrow-up"></i>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CTAs -->
+<div class="float-cta">
+  <a href="https://wa.me/919876543210" class="wa-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  <a href="#pricing" class="join-float">Join Today</a>
+</div>
+
+<!-- MOBILE BOTTOM CTA -->
+<div class="mob-cta">
+  <a href="#contact" class="btn-primary">Book Free Trial</a>
+  <a href="#pricing" class="btn-secondary">View Plans</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
